@@ -1,0 +1,12 @@
+[
+  { "key": "1", "title": "Lập trình React", "author": "Nguyễn Văn A", "category": "Công nghệ", "status": "Sẵn sàng" },
+  { "key": "2", "title": "Quản trị thư viện", "author": "Trần Thị B", "category": "Quản lý", "status": "Mượn" },
+  { "key": "3", "title": "Kỹ thuật phần mềm", "author": "Lê Văn C", "category": "Giáo trình", "status": "Sẵn sàng" },
+  { "key": "4", "title": "Cấu trúc dữ liệu", "author": "Phạm Văn D", "category": "Công nghệ", "status": "Sẵn sàng" },
+  { "key": "5", "title": "Lập trình TypeScript", "author": "Trần Minh", "category": "Công nghệ", "status": "Sẵn sàng" },
+  { "key": "6", "title": "Thiết kế phần mềm", "author": "Nguyễn Thị H", "category": "Giáo trình", "status": "Mượn" },
+  { "key": "7", "title": "Lịch sử văn học", "author": "Lê Lan", "category": "Văn học", "status": "Sẵn sàng" },
+  { "key": "8", "title": "Hệ điều hành", "author": "Phan Khoa", "category": "Công nghệ", "status": "Sẵn sàng" },
+  { "key": "9", "title": "Thuật toán", "author": "Đỗ Nam", "category": "Công nghệ", "status": "Bảo quản" },
+  { "key": "10", "title": "Quản lý dự án", "author": "Trần Huy", "category": "Quản lý", "status": "Sẵn sàng" }
+]

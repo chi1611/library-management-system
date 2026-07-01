@@ -1,0 +1,89 @@
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #f0f2f5;
+  color: #1f2937;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.logo {
+  height: 64px;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+}
+
+.page-content {
+  background: #ffffff;
+  border-radius: 16px;
+  min-height: 560px;
+}
+
+.ant-layout {
+  background: #f0f2f5;
+}
+
+.ant-layout-header,
+.ant-layout-footer {
+  background: #ffffff;
+}
+
+.ant-card {
+  border-radius: 16px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+/* Responsive: hide sider on small screens */
+@media (max-width: 768px) {
+  .ant-layout-sider {
+    display: none !important;
+  }
+  .ant-layout {
+    margin-left: 0 !important;
+  }
+  .page-content {
+    border-radius: 0 !important;
+    padding: 16px !important;
+  }
+}
+
+/* Dark mode */
+body.dark {
+  background: #0b1220;
+  color: #e6eef8;
+}
+
+body.dark .page-content {
+  background: #071025;
+}
+
+body.dark .ant-layout-header,
+body.dark .ant-layout-footer {
+  background: #071025 !important;
+}
+
+body.dark .ant-card {
+  background: #071025 !important;
+  color: #e6eef8;
+}
